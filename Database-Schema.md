@@ -1,4 +1,4 @@
-Our database tables and their column info are listed below.
+The underlying database tables and their respective column information are listed below. Half-A-Thousand-Little-Boxes wouldn't be anywhere without our schema!
 
 # Database Schema
 
