@@ -1,5 +1,5 @@
 
-Not sure where taggings should live. Will need in state to represent on photos if get to that part of bonus. 
+Not sure where taggings should live. Will need in state to represent on photos if get to that part of bonus. Profile page will come from the user takenPhotoIds array and the homepage will come from the user followingIds array. 
 ```
 {
   entities: {
@@ -8,13 +8,11 @@ Not sure where taggings should live. Will need in state to represent on photos i
         id: 1,
         caption: "The Monolith at Yosemite",
         photographerId: 37,
-        likerIds: [2001, 4032]
       },
       2: {
         id: 2,
         caption: "The Monolith at Tycho",
         photagrapherId: 2001,
-        likerIds: [2001, 37]
       },
       3: {
         id: 3,
@@ -26,14 +24,14 @@ Not sure where taggings should live. Will need in state to represent on photos i
       2001: {
         id: 2001,
         username: "Heywood Floyd",
-        authoredChirpIds: [2, 3],
+        takenPhotoIds: [2, 3],
         icon Url: "good profile pic photo url"
         following_ids [37]
       },
       37: {
         id: 37,
         username: "Ansel Adams",
-        authoredChirpIds: [2],
+        takenPhotoIds: [2],
         likedChirpIds: [1, 3],
         imgUrl: 'probably a url of him in a hat'
         following_ids [2001, 742]
@@ -43,8 +41,7 @@ Not sure where taggings should live. Will need in state to represent on photos i
  
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 20001 }
+  session: { currentUserId: 2001 }
 }
 ```
