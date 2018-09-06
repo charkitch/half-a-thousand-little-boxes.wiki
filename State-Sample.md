@@ -1,0 +1,50 @@
+
+Not sure where taggings should live. Will need in state to represent on photos if get to that part of bonus. 
+```
+{
+  entities: {
+    photos: {
+      1: {
+        id: 1,
+        caption: "The Monolith at Yosemite",
+        photographerId: 37,
+        likerIds: [2001, 4032]
+      },
+      2: {
+        id: 2,
+        caption: "The Monolith at Tycho",
+        photagrapherId: 2001,
+        likerIds: [2001, 37]
+      },
+      3: {
+        id: 3,
+        caption: "The Monolith at the UN",
+        authorId: 2001
+      }
+    },
+    users: {
+      2001: {
+        id: 2001,
+        username: "Heywood Floyd",
+        authoredChirpIds: [2, 3],
+        icon Url: "good profile pic photo url"
+        following_ids [37]
+      },
+      37: {
+        id: 37,
+        username: "Ansel Adams",
+        authoredChirpIds: [2],
+        likedChirpIds: [1, 3],
+        imgUrl: 'probably a url of him in a hat'
+        following_ids [2001, 742]
+      }
+    }
+  },
+ 
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 20001 }
+}
+```
