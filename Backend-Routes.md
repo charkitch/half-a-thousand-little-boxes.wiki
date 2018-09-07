@@ -20,7 +20,8 @@ GET / StaticPagesController#root
 * `POST /api/photos' - create a new photo
 * `DELETE /api/photos/:id` - delete this photo
 
-
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
+#bonus
 ## `tags`
+* `GET /api/tags/:id` -for finding all the photos tagged one thing. 
+Regular tags on photo would be pulled up along with the they belonged to. Discover will something with tags, either possibly showing a randomized sample of photos with different tags for diversity?
+
