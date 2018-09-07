@@ -8,7 +8,7 @@ GET / StaticPagesController#root
 
 ### `users`
 * `GET /api/user/:userid` - for users show page
-* POST /api/users` - sign up for new users, get to create.
+* `POST /api/users` - sign up for new users, get to create.
 
 ## `session`
 * `POST /api/session` -log in, session contr create. 
