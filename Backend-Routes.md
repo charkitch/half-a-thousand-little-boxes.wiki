@@ -17,7 +17,7 @@ GET / StaticPagesController#root
 ## `photos`
 * `GET /api/photos/:id` -for photo show page
 * `GET /api/users/:id/photos` - This should be nested so we can show all users photos?
-* `POST /api/photos' - create a new photo
+* `POST /api/photos` - create a new photo
 * `DELETE /api/photos/:id` - delete this photo
 
 #bonus
