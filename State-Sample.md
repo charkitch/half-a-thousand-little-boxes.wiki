@@ -28,7 +28,8 @@ Not sure where taggings should live. Will need in state to represent on photos i
         username: "Heywood Floyd",
         takenPhotoIds: [2, 3],
         icon Url: "good profile pic photo url"
-        following_ids [37]
+        following_ids [37],
+        followee: [37], 
       },
       37: {
         id: 37,
@@ -36,7 +37,8 @@ Not sure where taggings should live. Will need in state to represent on photos i
         takenPhotoIds: [2],
         likedChirpIds: [1, 3],
         imgUrl: 'probably a url of him in a hat'
-        following_ids [2001, 742]
+        following_ids: [2001, 742],
+        followeeIds: [37],
       }
     }
   },
