@@ -8,6 +8,7 @@ Not sure where taggings should live. Will need in state to represent on photos i
         id: 1,
         caption: "The Monolith at Yosemite",
         photographerId: 37,
+        likersID: [37]
       },
       2: {
         id: 2,
@@ -17,7 +18,8 @@ Not sure where taggings should live. Will need in state to represent on photos i
       3: {
         id: 3,
         caption: "The Monolith at the UN",
-        authorId: 2001
+        authorId: 2001,
+        likersId: [37]
       }
     },
     users: {
