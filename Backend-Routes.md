@@ -9,10 +9,14 @@ GET / StaticPagesController#root
 ### `users`
 * `GET /api/user/:userid` - for users show page
 * `POST /api/users` - sign up for new users, get to create.
+  ## `followings`
+        * `DELETE /api/users/followings` - to destroy follow
+        * `POST /api/users/followings` - to create follows
 
 ## `session`
 * `POST /api/session` -log in, session contr create. 
-* `DELETE /api/session` - log out, session contr destroy. 
+* `DELETE /api/session` - log out, session contr destroy.
+
 
 ## `photos`
 * `GET /api/photos/:id` -for photo show page
