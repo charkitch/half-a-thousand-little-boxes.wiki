@@ -31,7 +31,7 @@ index on session token | int | for lookup when we query current user, not null
 | Column Name   | Data-Type          | Comment |
 | ------------- |:-------------:| -----:|
 | id    | integer | primary key, unique, not null  |
-| url id   | string      |   unique, I think?, not null  |
+| url id   | string      |   unique, not null  |
 | photographer id | integer     |  not null |
 | caption | string | not null false, totes optional
 | index on photographer id | integer | for uniqueness, not null
