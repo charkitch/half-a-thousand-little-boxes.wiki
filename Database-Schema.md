@@ -10,7 +10,7 @@ The underlying database tables and their respective column information are liste
 | session token     | string | not needed as unique, not null  |
 | password digest | string     |    not unique, not null  |
 | email |        string | unique, not null |
-| icon image url | string | null: false needed, default in model level to default icon url?
+| icon image url | string | null: false, set default in model. 
 | header image url | string | optional?
 | bio | string | optional, this table feels pretty big at this point
 |time stamps | default | `` |
