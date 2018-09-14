@@ -27,7 +27,7 @@ index on session token | int | for lookup when we query current user, not null
 | index on follower | integer    |  for both uniqueness and lookup of relationship, not null  |
 | index on followee | integer    |  for both uniqueness and lookup of relationship, not null  |
 
-## Pictures
+## Posts
 | Column Name   | Data-Type          | Comment |
 | ------------- |:-------------:| -----:|
 | id    | integer | primary key, unique, not null  |
