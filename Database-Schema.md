@@ -33,7 +33,8 @@ index on session token | int | for lookup when we query current user, not null
 | id    | integer | primary key, unique, not null  |
 | url id   | string      |   unique, not null  |
 | photographer id | integer     |  not null |
-| caption | string | not null false, totes optional
+| title | string | allowed to be or not to be
+| caption | text | null allowed, totes optional
 | index on photographer id | integer | for uniqueness, not null
 | timestamps | def | --
 
