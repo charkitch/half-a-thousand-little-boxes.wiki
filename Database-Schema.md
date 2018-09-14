@@ -38,6 +38,7 @@ index on session token | int | for lookup when we query current user, not null
 | index on photographer id | integer | for uniqueness, not null
 | timestamps | def | --
 
+*Frames have_one_attached, AWS hosted image.
 
 ## Taggings  > Bonus
 | Column Name   | Data-Type          | Comment |
