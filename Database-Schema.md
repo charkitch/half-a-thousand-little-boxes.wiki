@@ -18,7 +18,7 @@ index on username| integer | for speedy lookup during login and DB level usernam
 index on email | integer | just for enforcing uniqueness on the database level, not null
 index on session token | int | for lookup when we query current user, not null
 
-## Follows
+## Followings
 | Column Name   | Data-Type          | Comment |
 | ------------- |:-------------:| -----:|
 | id    | integer | primary key, unique, not null  |
